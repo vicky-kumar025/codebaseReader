@@ -1,0 +1,21 @@
+{
+ 
+  "compilerOptions": {
+   
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "commonjs",
+    "target": "es6",
+    "types": ["node"],
+  
+
+    // Stricter Typechecking Options
+   
+
+
+    // Recommended Options
+    "strict": true,
+    "esModuleInterop": true
+   
+  }
+}
